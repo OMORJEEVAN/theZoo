@@ -33,7 +33,7 @@ pip install --user -r requirements.txt
 
 Start by running the console:
 
-`python theZoo.py`
+`python theZoo.py `
 
 
 ## License
